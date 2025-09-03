@@ -1,4 +1,4 @@
-#ROCKPAPERSCISSORS
+# ROCKPAPERSCISSORS
 This is the 3rd i build during my 100days of swiftUI journee, it was basically just a challenge to assess the previous lessons
 
 ## What i learned
